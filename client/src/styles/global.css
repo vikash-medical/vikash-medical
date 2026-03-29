@@ -1,0 +1,105 @@
+/* 🔹 Tailwind Base */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔹 Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔹 Body */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f3f4f6; /* gray-100 */
+  color: #111827; /* gray-900 */
+}
+
+/* 🔹 Scrollbar (mobile smooth feel) */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* 🔹 Input Global */
+input,
+button {
+  font-family: inherit;
+  outline: none;
+}
+
+/* 🔹 Button Base */
+button {
+  transition: all 0.15s ease;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* 🔹 Card Style */
+.card {
+  @apply bg-white rounded-xl shadow-sm p-3;
+}
+
+/* 🔹 Status Badge */
+.badge {
+  @apply text-[10px] px-2 py-1 rounded-full;
+}
+
+/* 🔹 Container (mobile first) */
+.container {
+  @apply px-4 py-4 pb-20;
+}
+
+/* 🔹 Title */
+.title {
+  @apply text-lg font-semibold mb-3;
+}
+
+/* 🔹 Input Field */
+.input {
+  @apply w-full border rounded-lg px-3 py-2 text-sm mb-3
+         focus:ring-2 focus:ring-blue-400;
+}
+
+/* 🔹 Primary Button */
+.btn-primary {
+  @apply w-full bg-blue-600 text-white py-2 rounded-lg text-sm font-medium;
+}
+
+/* 🔹 Green Button */
+.btn-green {
+  @apply bg-green-500 text-white text-xs py-1.5 rounded-lg;
+}
+
+/* 🔹 Red Button */
+.btn-red {
+  @apply bg-red-500 text-white text-xs py-1.5 rounded-lg;
+}
+
+/* 🔹 Gray Button */
+.btn-dark {
+  @apply bg-gray-800 text-white text-xs py-1.5 rounded-lg;
+}
+
+/* 🔹 Flex Center */
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+/* 🔹 Small Text */
+.text-muted {
+  @apply text-xs text-gray-500;
+}
+
+/* 🔹 Empty State */
+.empty {
+  @apply text-center text-sm text-gray-400;
+}
